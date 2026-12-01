@@ -1,0 +1,21 @@
+{
+  "name": "aoc-2026",
+  "type": "module",
+  "private": true,
+  "imports": {
+    "#util/*": "./src/util/*.ts"
+  },
+  "scripts": {
+    "day": "node index.ts",
+    "dev": "node --watch index.ts",
+    "new": "node --env-file-if-exists=.env new.ts",
+    "compare": "node compare.ts",
+    "typecheck": "tsc",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.1",
+    "typescript": "^7.0.2"
+  }
+}
